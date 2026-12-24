@@ -2,7 +2,7 @@
 
 **Root 安卓悬浮 AI 屏幕问答助手：音量键呼出，截屏问 AI。**
 
-开发者：**wangziyuan609-hub**（所有代码由 DeepSeek V4.1 Flash 1214 完成）
+开发者：**wangziyuan609-hub**（所有代码由 DeepSeek V4.1 Flash 1214 完成）（gpt6.3审核）
 
 开启后：
 
