@@ -1,0 +1,31 @@
+# 本地构建与签名材料
+*.keystore
+*.jks
+*.apk
+!/mockexam/mockexam.apk
+!/ScreenMind.apk
+!/FocusCloak/FocusCloak.apk
+*.idsig
+*.aab
+/build/
+/out/
+/FocusCloak/build/
+/FocusCloak/libs/
+
+# 本地构建脚本（含个人路径/签名配置）
+/build.ps1
+/FocusCloak/build.ps1
+/build-cn/
+
+# 本地临时文件和备份
+/backup/
+/tmp/
+/notes/
+/downloads/
+/output/
+*.bak
+*.tmp
+
+# 凭据
+.github_token
+.env
