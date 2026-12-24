@@ -1,8 +1,7 @@
 # ScreenMind
+📥 **一键下载**：[ScreenMind.apk](https://github.com/wangziyuan609-hub/ScreenMind/releases/latest/download/ScreenMind.apk)
 
 **Root 安卓悬浮 AI 屏幕问答助手：音量键呼出，截屏问 AI。**
-
-开发者：**wangziyuan609-hub**（所有代码由 DeepSeek V4.1 Flash 1214 完成）（gpt6.3审核）
 
 开启后：
 
@@ -225,10 +224,12 @@ ScreenMind 本项目采用 **MIT License**，见 [LICENSE](LICENSE)。第三方�
 
 ## 附件
 
-以下文件可直接安装，用于在本机测试：
+点击文件名可直接下载，安装后在本机测试：
 
-1. [ScreenMind.apk](ScreenMind.apk) — 主程序（v0.2，arm64-v8a，需要 root）
-2. [FocusCloak.apk](FocusCloak/FocusCloak.apk) — 配套 LSPosed 模块（在 Vector 中启用）
-3. [mockexam.apk](mockexam/mockexam.apk) — 模拟考试测试 App（debug 签名，仅用于测试）
+1. [ScreenMind.apk](https://github.com/wangziyuan609-hub/ScreenMind/releases/latest/download/ScreenMind.apk) — 主程序（v0.2，arm64-v8a，需要 root）
+2. [FocusCloak.apk](https://github.com/wangziyuan609-hub/ScreenMind/releases/latest/download/FocusCloak.apk) — 配套 LSPosed 模块（在 Vector 中启用）
+3. [mockexam.apk](https://github.com/wangziyuan609-hub/ScreenMind/releases/latest/download/mockexam.apk) — 模拟考试测试 App（debug 签名，仅用于测试）
 
 > FocusCloak 目前硬编码了学习通和 MockExam 两个包名；其他目标 App 需要改代码重新编译。
+
+开发者：**wangziyuan609-hub**（所有代码由 DeepSeek V4.1 Flash 1214 完成）（gpt6.3审核）
